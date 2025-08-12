@@ -1,0 +1,79 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Primary gradient -->
+    <linearGradient id="primaryGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3B82F6" />
+      <stop offset="100%" style="stop-color:#1D4ED8" />
+    </linearGradient>
+    
+    <!-- Secondary gradient -->
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F59E0B" />
+      <stop offset="100%" style="stop-color:#D97706" />
+    </linearGradient>
+    
+    <!-- Background gradient -->
+    <radialGradient id="bgGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#3B82F6;stop-opacity:0.08" />
+      <stop offset="100%" style="stop-color:#3B82F6;stop-opacity:0.03" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="60" cy="60" r="55" fill="url(#bgGradient)"/>
+  
+  <!-- Main logo container -->
+  <g transform="translate(60, 60)">
+    <!-- Delivery box/container -->
+    <g>
+      <!-- Box shadow -->
+      <rect x="-16" y="-12" width="32" height="24" rx="6" fill="#000000" opacity="0.1" transform="translate(2, 2)"/>
+      
+      <!-- Main box -->
+      <rect x="-16" y="-12" width="32" height="24" rx="6" fill="url(#primaryGradient)"/>
+      
+      <!-- Box highlight -->
+      <rect x="-14" y="-10" width="28" height="4" rx="2" fill="#FFFFFF" opacity="0.3"/>
+      
+      <!-- Box tape/seal -->
+      <rect x="-16" y="-2" width="32" height="4" fill="url(#accentGradient)"/>
+      <rect x="-2" y="-12" width="4" height="24" fill="url(#accentGradient)"/>
+    </g>
+    
+    <!-- Speed wings -->
+    <g opacity="0.8">
+      <!-- Left wing -->
+      <path d="M-16 -5 Q-28 -8 -32 -2 Q-28 4 -16 0 Z" fill="url(#primaryGradient)" opacity="0.6"/>
+      <!-- Right wing -->
+      <path d="M16 -5 Q28 -8 32 -2 Q28 4 16 0 Z" fill="url(#primaryGradient)" opacity="0.6"/>
+    </g>
+    
+    <!-- Motion trails -->
+    <g opacity="0.5">
+      <path d="M-40 -8 L-25 -8" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"/>
+      <path d="M-38 -3 L-25 -3" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"/>
+      <path d="M-36 2 L-25 2" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"/>
+      <path d="M-40 7 L-25 7" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    
+    <!-- Flavor elements -->
+    <g>
+      <!-- Steam/aroma lines -->
+      <path d="M-8 -18 Q-6 -25 -4 -18 Q-2 -25 0 -18 Q2 -25 4 -18 Q6 -25 8 -18" 
+            stroke="url(#accentGradient)" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.7"/>
+      
+      <!-- Flavor dots -->
+      <circle cx="-12" cy="18" r="2" fill="#F59E0B"/>
+      <circle cx="0" cy="20" r="1.5" fill="#3B82F6"/>
+      <circle cx="12" cy="18" r="2" fill="#F59E0B"/>
+      <circle cx="-6" cy="22" r="1" fill="#3B82F6"/>
+      <circle cx="6" cy="22" r="1" fill="#F59E0B"/>
+    </g>
+    
+    <!-- Speed indicator -->
+    <g transform="translate(20, -8)">
+      <circle cx="0" cy="0" r="8" fill="url(#accentGradient)"/>
+      <path d="M-3 -2 L3 0 L-3 2 Z" fill="#FFFFFF"/>
+    </g>
+  </g>
+</svg>
